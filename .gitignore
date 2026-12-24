@@ -1,0 +1,20 @@
+# ModelSim / QuestaSim
+work/
+*.wlf
+transcript
+
+# VCS
+simv*
+csrc/
+ucli.key
+vc_hdrs.h
+
+# Icarus Verilog
+*.vvp
+a.out
+
+# Waves, logs, coverage
+*.vcd
+*.log
+*.ucdb
+*.bak
